@@ -1,0 +1,38 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.box{
+  width: 100%;
+  height: auto;
+  background-color: antiquewhite;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.list{
+  display: flex;
+}
+.list li{
+  list-style: none;
+}
+.toggle{
+  display: none;
+}
+@media(max-width:768px){
+}
+body{background-color: aqua;}
+.list{
+  display: none;
+}
+.toggle{
+  display: block;
+  font-size: 50px;
+}
+img{
+  height: 400px;
+  width: 400px;
+  align-items: center;
+  justify-content:space-around;
+}
